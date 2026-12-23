@@ -3,10 +3,10 @@
   "LOGIN_METHOD": "appstate",
   "BOTNAME": "🩷𓆩๛⃝𝐌𝐀𝐍𝐎𓆪𓆤",
   "PREFIX": ".",
-  "ADMINBOT": [61595618742517],
+  "ADMINBOT": [61596836424155],
   "ADMIN_NAME": "Raja g",
   "ADMINBOT_NAMES": {
-    "61595618742517": "Raja g"
+    "61596836424155": "Raja g"
   },
   "PREFIX_ENABLED": true,
   "REACT_DELETE_EMOJI": "😡",
@@ -25,7 +25,7 @@
   "NOTIFY_TID": "61595618742517",
   "AI_NAME": "Mano",
   "AI_OWNER": "Raja g",
-  "AI_OWNER_UID": "61595618742517",
+  "AI_OWNER_UID": "61596836424155",
   "AI_MODEL": "gpt-oss-120b",
   "AI_ENABLED": true,
   "AI_API_KEY": "csk-9tevkhkfp6weddwy955rf6mt9f3fy8hhtjeptxv42wdvcr8j",
